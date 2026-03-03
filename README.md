@@ -1,0 +1,2 @@
+# akaibing_AI_Chat_Checking
+akaibing_AI_bodyChecking 실무 3조
